@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Treble Engineering & Projects</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.emailjs) emailjs.init("YOUR_PUBLIC_KEY"); /* <-- replace */
+    });
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo"><span class="bolt">⚡</span> TREBLE ENGINEERING & PROJECTS</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+      <a href="services.html" class="nav-btn"><i class="fas fa-tools"></i> Services</a>
+      <a href="gallery.html" class="nav-btn"><i class="fas fa-images"></i> Gallery</a>
+      <a href="about.html" class="nav-btn"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html" class="nav-btn active"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="reviews.html" class="nav-btn"><i class="fas fa-star"></i> Reviews</a>
+    </nav>
+  </header>
+
+  <main class="contact-section gradient-bg">
+    <div class="section-tag"><i class="fas fa-phone"></i> GET IN TOUCH</div>
+    <h2 class="section-title">REQUEST A QUOTE</h2>
+    <div class="underline"></div>
+
+    <!-- Theme Switcher -->
+    <div id="themeSwitcher" class="theme-switcher">
+      <h3>Theme</h3>
+      <button data-theme="light">Light</button>
+      <button data-theme="dark">Dark</button>
+      <button data-theme="midnight">Midnight</button>
+      <button data-theme="glow">Orange Glow</button>
+    </div>
+
+    <!-- Left Progress Bar -->
+    <div class="left-progress"><div id="progressBar"></div></div>
+
+    <!-- Main Form Card -->
+    <div class="gradient-border">
+      <div class="form-container scroll-animate">
+        <!-- Progress Dots -->
+        <div class="progress-steps">
+          <div class="step" id="s1">1</div>
+          <div class="step" id="s2">2</div>
+          <div class="step" id="s3">3</div>
+          <div class="step" id="s4">4</div>
+          <div class="step" id="s5">5</div>
+        </div>
+
+        <!-- QUOTE FORM -->
+        <form id="quoteForm" novalidate>
+          <div class="input-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label>Full Name</label>
+          </div>
+          <div class="input-group">
+            <input type="tel" id="phone" placeholder=" " required />
+            <label>Phone Number</label>
+          </div>
+          <div class="input-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label>Email Address</label>
+          </div>
+          <div class="input-group select-group">
+            <select id="service" required>
+              <option value="" disabled selected></option>
+              <option value="Electrical">Electrical</option>
+              <option value="Solar">Solar Energy</option>
+              <option value="Security">Security & Gate Motors</option>
+              <option value="Welding">Welding & Fabrication</option>
+              <option value="Mechanical">Mechanical</option>
+            </select>
+            <label>Service Required</label>
+          </div>
+          <div class="input-group textarea-group">
+            <textarea id="message" placeholder=" " rows="5" required></textarea>
+            <label>Message</label>
+            <button type="button" id="voiceBtn" class="voice-btn">🎤 Speak</button>
+            <button type="button" id="aiFill" class="ai-btn">🤖 Auto‑Write Message</button>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-orange submit-btn">SEND MESSAGE</button>
+            <span id="submitBadge" class="submit-badge" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <!-- OR Divider -->
+        <div class="divider"><span>OR</span></div>
+
+        <p class="contact-message">PRESS THE FOLLOWING ICON YOU DESIRE TO CONTACT US!</p>
+
+        <!-- Contact Icons -->
+        <div class="contact-icons glow-icons">
+          <a href="mailto:trebleengineeringprojects@gmail.com" title="Email" class="icon-email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.facebook.com/share/1ApBATtRXa/" target="_blank" title="Facebook" class="icon-facebook"><i class="fab fa-facebook"></i></a>
+          <a href="tel:0682347231" title="Call Us" class="icon-phone"><i class="fas fa-phone-alt"></i></a>
+          <a href="https://wa.me/27682347231" target="_blank" title="WhatsApp" class="icon-whatsapp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.tiktok.com/@trebleegineeringprojects?_r=1&_t=ZS-948QV3hybsf" target="_blank" title="TikTok" class="icon-tiktok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://x.com/trebleengi27058" target="_blank" title="Twitter/X" class="icon-x"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews preview -->
+    <section class="reviews-section">
+      <h3 class="section-title" style="margin-top:40px;">WHAT OUR CLIENTS SAY</h3>
+      <div class="underline"></div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-top">
+            <div class="avatar">L</div>
+            <div>
+              <h4 style="margin:0;">Lebohang M.</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p>Professional service and fast turnaround. Highly recommend Treble Engineering!</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top">
+            <div class="avatar">T</div>
+            <div>
+              <h4 style="margin:0;">Thando K.</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p>They handled my DB board upgrade and safety checks perfectly. Great team.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top">
+            <div class="avatar">N</div>
+            <div>
+              <h4 style="margin:0;">Neo P.</h4>
+              <div class="stars">★★★★☆</div>
+            </div>
+          </div>
+          <p>Excellent communication and solid workmanship on our welding project.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:20px;">
+        <a href="reviews.html" class="btn btn-orange"><i class="fas fa-star"></i> See All Reviews & Write One</a>
+      </div>
+    </section>
+
+    <!-- Suggestion Box -->
+    <section class="reviews-section">
+      <h3 class="section-title" style="margin-top:40px;">TESTIMONIALS & SUGGESTIONS</h3>
+      <div class="underline"></div>
+      <div class="suggestion-box gradient-border">
+        <div class="suggestion-inner">
+          <h4>Have a suggestion for us?</h4>
+          <form id="suggestForm">
+            <div class="input-group">
+              <input type="text" id="suggName" placeholder=" " required />
+              <label>Your Name</label>
+            </div>
+            <div class="input-group">
+              <input type="email" id="suggEmail" placeholder=" " required />
+              <label>Your Email</label>
+            </div>
+            <div class="input-group textarea-group">
+              <textarea id="suggMessage" placeholder=" " rows="4" required></textarea>
+              <label>Your Suggestion</label>
+            </div>
+            <div class="submit-row">
+              <button type="submit" class="btn btn-orange submit-btn">SEND SUGGESTION</button>
+              <span id="suggBadge" class="submit-badge" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Width Map -->
+    <section class="map-tilt-wrap">
+      <div class="map-tilt">
+        <iframe
+          src="https://www.google.com/maps?q=Phuthaditjhaba%20Free%20State&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+  <footer><p>&copy; 2026 Treble Engineering And Projects</p></footer>
+</body>
+</html>

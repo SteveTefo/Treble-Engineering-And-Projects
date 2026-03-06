@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services - Treble Engineering & Projects</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="logo"><span class="bolt">⚡</span> TREBLE ENGINEERING & PROJECTS</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+      <a href="services.html" class="nav-btn active"><i class="fas fa-tools"></i> Services</a>
+      <a href="gallery.html" class="nav-btn"><i class="fas fa-images"></i> Gallery</a>
+      <a href="about.html" class="nav-btn"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html" class="nav-btn"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="reviews.html" class="nav-btn"><i class="fas fa-star"></i> Reviews</a>
+    </nav>
+  </header>
+
+  <main class="services-container">
+
+    <div class="section-tag"><i class="fas fa-bolt"></i> EXPERTISE</div>
+    <h2 class="section-title">ELECTRICAL SERVICES</h2>
+    <div class="underline"></div>
+    <p class="section-subtext" style="max-width:900px;margin:0 auto;color:#334;">
+      Professional electrical solutions for residential, commercial, and industrial needs.
+    </p>
+
+    <!-- ELECTRICAL -->
+    <div class="service-grid">
+      <div class="service-card scroll-animate">
+        <img src="domestic.jpg" alt="Domestic Electrical"/>
+        <div class="card-content">
+          <h3>Domestic Electrical</h3>
+          <ul class="check-list">
+            <li><i class="fas fa-check"></i> House Wiring</li>
+            <li><i class="fas fa-check"></i> Lighting Installation</li>
+            <li><i class="fas fa-check"></i> Socket & Switch Repairs</li>
+            <li><i class="fas fa-check"></i> Electrical Fault Finding</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card scroll-animate">
+        <img src="industrial.jpg" alt="Industrial Electrical"/>
+        <div class="card-content">
+          <h3>Industrial Electrical</h3>
+          <ul class="check-list">
+            <li><i class="fas fa-check"></i> Three Phase Installation</li>
+            <li><i class="fas fa-check"></i> Power Distribution</li>
+            <li><i class="fas fa-check"></i> Machine Wiring</li>
+            <li><i class="fas fa-check"></i> COC Certification</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECURITY -->
+    <div class="specialty-box scroll-animate">
+      <div class="section-tag"><i class="fas fa-shield-alt"></i> SECURITY SYSTEMS</div>
+      <h2 class="section-title">GATE MOTORS & SECURITY</h2>
+      <div class="card-white">
+        <h3>Gate Motor Services</h3>
+        <p>Installation, maintenance and repairs of automated gate motor systems.</p>
+        <img src="gatemotor.jpg" alt="Gate Motor Services" class="stove-img"/>
+        <ul class="check-list">
+          <li><i class="fas fa-check"></i> Gate Motor Installation</li>
+          <li><i class="fas fa-check"></i> Gate Motor Repairs</li>
+          <li><i class="fas fa-check"></i> Remote Programming</li>
+          <li><i class="fas fa-check"></i> Access Control Integration</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WELDING -->
+    <div class="specialty-box scroll-animate">
+      <div class="section-tag"><i class="fas fa-fire"></i> METAL FABRICATION</div>
+      <h2 class="section-title">WELDING SERVICES</h2>
+      <div class="card-white">
+        <span class="badge" style="background:var(--orange);color:#fff;padding:6px 10px;border-radius:20px;">SPECIALTY</span>
+        <h3>Custom Steel Stoves</h3>
+        <p>Built to last with precision welding and premium materials.</p>
+        <img src="stove.jpg" alt="Custom Steel Stove" class="stove-img"/>
+        <ul class="check-list">
+          <li><i class="fas fa-check"></i> Custom Designs</li>
+          <li><i class="fas fa-check"></i> Durable Construction</li>
+        </ul>
+        <span class="best-seller" style="color:#f4b400;font-weight:700;">
+          <i class="fas fa-star"></i> Best Seller
+        </span>
+      </div>
+    </div>
+
+    <!-- SOLAR -->
+    <div class="specialty-box scroll-animate">
+      <div class="section-tag"><i class="fas fa-solar-panel"></i> SOLAR ENERGY</div>
+      <h2 class="section-title">SOLAR INSTALLATION & BACKUP POWER</h2>
+      <div class="card-white">
+        <h3>Solar System Installations</h3>
+        <p>Reliable and efficient solar energy solutions for homes and businesses.</p>
+        <img src="solar.jpg" alt="Custom Solar System" class="solar-img"/>
+        <ul class="check-list">
+          <li><i class="fas fa-check"></i> Solar Panel Installation</li>
+          <li><i class="fas fa-check"></i> Inverter Setup & Wiring</li>
+          <li><i class="fas fa-check"></i> Battery Backup Systems</li>
+          <li><i class="fas fa-check"></i> Hybrid & Off‑Grid Solutions</li>
+          <li><i class="fas fa-check"></i> Solar Maintenance & Repairs</li>
+        </ul>
+        <span class="best-seller" style="color:#f4b400;font-weight:700;">
+          <i class="fas fa-star"></i> Popular Service
+        </span>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="home-cta scroll-animate">
+      <p>Interested in any of our services? <strong>Get in touch today!</strong></p>
+      <div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:15px;">
+        <a href="contact.html" class="btn btn-orange"><i class="fas fa-envelope"></i> Request a Quote</a>
+        <a href="reviews.html" class="btn btn-outline-navy"><i class="fas fa-star"></i> See What Clients Say</a>
+      </div>
+    </div>
+
+  </main>
+
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+  <footer><p>&copy; 2026 Treble Engineering And Projects</p></footer>
+</body>
+</html>

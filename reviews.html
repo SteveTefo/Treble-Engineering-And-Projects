@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reviews & Testimonials - Treble Engineering & Projects</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.emailjs) emailjs.init("YOUR_PUBLIC_KEY"); /* <-- replace */
+    });
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo"><span class="bolt">⚡</span> TREBLE ENGINEERING & PROJECTS</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-btn"><i class="fas fa-home"></i> Home</a>
+      <a href="services.html" class="nav-btn"><i class="fas fa-tools"></i> Services</a>
+      <a href="gallery.html" class="nav-btn"><i class="fas fa-images"></i> Gallery</a>
+      <a href="about.html" class="nav-btn"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html" class="nav-btn"><i class="fas fa-envelope"></i> Contact</a>
+      <a href="reviews.html" class="nav-btn active"><i class="fas fa-star"></i> Reviews</a>
+    </nav>
+  </header>
+
+  <main class="services-container">
+    <div class="section-tag"><i class="fas fa-comments"></i> CUSTOMER VOICES</div>
+    <h2 class="section-title">REVIEWS & TESTIMONIALS</h2>
+    <div class="underline"></div>
+
+    <!-- Rating Summary -->
+    <section class="reviews-summary">
+      <div class="summary-card gradient-border">
+        <div class="summary-inner">
+          <div class="summary-left">
+            <div id="avgRating" class="summary-score">0.0</div>
+            <div id="avgStars" class="summary-stars">★★★★★</div>
+            <div id="totalCount" class="summary-count">0 reviews</div>
+          </div>
+          <div class="summary-right">
+            <div class="bar-row"><span>5★</span><div class="bar"><div id="bar5" class="bar-fill"></div></div></div>
+            <div class="bar-row"><span>4★</span><div class="bar"><div id="bar4" class="bar-fill"></div></div></div>
+            <div class="bar-row"><span>3★</span><div class="bar"><div id="bar3" class="bar-fill"></div></div></div>
+            <div class="bar-row"><span>2★</span><div class="bar"><div id="bar2" class="bar-fill"></div></div></div>
+            <div class="bar-row"><span>1★</span><div class="bar"><div id="bar1" class="bar-fill"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls -->
+    <section class="reviews-controls">
+      <div class="chips">
+        <button class="chip active" data-min="0">All</button>
+        <button class="chip" data-min="5">5★</button>
+        <button class="chip" data-min="4">4★+</button>
+        <button class="chip" data-min="3">3★+</button>
+      </div>
+      <div class="controls-right">
+        <input id="reviewSearch" type="search" placeholder="Search reviews..." aria-label="Search reviews">
+        <select id="reviewSort" aria-label="Sort reviews">
+          <option value="newest">Newest</option>
+          <option value="highest">Highest Rated</option>
+          <option value="lowest">Lowest Rated</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Reviews List -->
+    <section id="reviewsApp" class="reviews-section">
+      <div id="reviewsList" class="reviews-grid page"></div>
+      <button id="loadMoreReviews" class="btn btn-orange load-more">LOAD MORE</button>
+    </section>
+
+    <!-- Write a Review -->
+    <section class="write-review">
+      <h3 class="section-title">WRITE A REVIEW</h3>
+      <div class="underline"></div>
+      <div class="gradient-border">
+        <form id="reviewForm" class="review-form">
+          <!-- Honeypot -->
+          <input type="text" id="company" name="company" style="display:none;" tabindex="-1" autocomplete="off"/>
+
+          <!-- Star input -->
+          <div class="star-input" aria-label="Select rating">
+            <button type="button" class="star" data-value="1" aria-label="1 star"><i class="fas fa-star"></i></button>
+            <button type="button" class="star" data-value="2" aria-label="2 stars"><i class="fas fa-star"></i></button>
+            <button type="button" class="star" data-value="3" aria-label="3 stars"><i class="fas fa-star"></i></button>
+            <button type="button" class="star" data-value="4" aria-label="4 stars"><i class="fas fa-star"></i></button>
+            <button type="button" class="star" data-value="5" aria-label="5 stars"><i class="fas fa-star"></i></button>
+            <input type="hidden" id="reviewRating" value="0">
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <input type="text" id="reviewName" placeholder=" " required />
+              <label>Your Name</label>
+            </div>
+            <div class="input-group">
+              <input type="email" id="reviewEmail" placeholder=" " />
+              <label>Email (optional)</label>
+            </div>
+          </div>
+
+          <div class="input-group textarea-group">
+            <textarea id="reviewMessage" placeholder=" " rows="4" required></textarea>
+            <label>Your Review</label>
+            <div class="char-count"><span id="charCurrent">0</span>/500</div>
+          </div>
+
+          <div class="submit-row">
+            <button type="submit" class="btn btn-orange submit-btn review-submit">SUBMIT REVIEW</button>
+            <span id="reviewBadge" class="submit-badge" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA back to contact -->
+    <div class="home-cta scroll-animate">
+      <p>Need our services? <strong>Get in touch today!</strong></p>
+      <div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap;margin-top:15px;">
+        <a href="contact.html" class="btn btn-orange"><i class="fas fa-envelope"></i> Contact Us</a>
+        <a href="services.html" class="btn btn-outline-navy"><i class="fas fa-tools"></i> Our Services</a>
+      </div>
+    </div>
+  </main>
+
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+  <footer><p>&copy; 2026 Treble Engineering And Projects</p></footer>
+</body>
+</html>
